@@ -1,0 +1,181 @@
+﻿
+.Grid {
+    background-color: #fff;
+    margin: 5px 0 10px 0;
+    border: solid 1px #525252;
+    border-collapse: collapse;
+    font-family: Calibri;
+    color: #474747;
+    width: 100%;
+}
+
+    .Grid td {
+        padding: 5px;
+        border: solid 1px #c1c1c1;
+    }
+
+    .Grid th {
+        padding: 4px 2px;
+        color: #000;
+        background: #C6DEFF url(/DXR.axd?r=0_121-LnWYd) repeat-x;
+        border-left: solid 1px #525252;
+        font-size: 0.9em;
+    }
+
+    .Grid .alt {
+        background: #fcfcfc url(Images/grid-alt.png) repeat-x top;
+    }
+
+    .Grid .pgr {
+        background: #363670 url(Images/grid-pgr.png) repeat-x top;
+    }
+
+        .Grid .pgr table {
+            margin: 3px 0;
+        }
+
+        .Grid .pgr td {
+            border-width: 0;
+            padding: 0 6px;
+            border-left: solid 1px #666;
+            font-weight: bold;
+            color: #fff;
+            line-height: 12px;
+        }
+
+        .Grid .pgr a {
+            color: Gray;
+            text-decoration: none;
+        }
+
+            .Grid .pgr a:hover {
+                color: #000;
+                text-decoration: none;
+            }
+
+#sthash.fC9BhAgo.dpuf .ui-datepicker {
+    font-size: 8pt !important;
+}
+
+.auto-style1 {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 13px;
+    font-weight: normal;
+    color: #333;
+    text-decoration: none;
+    padding-left: 5px;
+    padding-right: 5px;
+    text-align: center;
+    background-color: #cccccc;
+    width: 11%;
+}
+
+.auto-style2 {
+    width: 11%;
+}
+
+.auto-style3 {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 13px;
+    font-weight: normal;
+    color: #666;
+    text-decoration: none;
+    text-align: left;
+    vertical-align: top;
+    height: 16px;
+    padding-left: 20px;
+}
+
+.auto-style4 {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 13px;
+    font-weight: normal;
+    color: #666;
+    text-decoration: none;
+    text-align: left;
+    vertical-align: top;
+    height: 16px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.cls-sub-topic {
+    border-bottom: solid 1px #ccc;
+    margin: 25px 0px 20px 15px;
+    padding: 0px 0px 0px 0px;
+    width: 98.4%;
+    color: black;
+    overflow: hidden;
+}
+
+    .cls-sub-topic h2 {
+        margin: 0px 0px 1px 0px !important;
+        color: black;
+        float: left;
+        font-size: 20px;
+        color: #3A7FBA;
+    }
+
+    .cls-sub-topic i {
+        float: left;
+        padding-right: 10px;
+        font-size: 20px;
+        margin-top: 2px;
+        color: #3A7FBA;
+    }
+
+.padding-left-none {
+    padding-left: 0px !important;
+}
+
+.padding-right-none {
+    padding-left: 0px !important;
+}
+
+.mandatory {
+    color: red;
+}
+
+.color-box {
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    background-color: #ccc;
+    position: absolute;
+    left: 5px;
+    top: 5px;
+}
+
+.borderHidden {
+    border-right: none;
+}
+
+/*popup content start*/
+.popup-content-main {
+    width: 960px;
+    height: 500px;
+    margin: 20px;
+}
+
+.popup-content-header {
+    padding: 10px;
+    color: #000;
+    background: #C6DEFF url(/DXR.axd?r=0_121-LnWYd) repeat-x;
+    border-bottom: solid 1px #c1c1c1;
+    font-size: 0.9em;
+    text-align: center;
+    width: 103.1%;
+    margin-left: -15px;
+}
+
+.popup-content-body {
+    border: solid 1px #ccc;
+    margin-bottom: 20px;
+}
+
+.popup-content-grid {
+    width: 100%;
+    height: 500px;
+    overflow: auto;
+}
+/*popup content end*/
