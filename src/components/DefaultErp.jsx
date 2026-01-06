@@ -1,4 +1,4 @@
-import { useState,useEffect } from "react";
+import { useState, useEffect } from "react";
 import { VerifyUser } from "../Services/LoginServices";
 import { useNavigate } from "react-router-dom";
 
@@ -10,7 +10,18 @@ function DefaultErp() {
     const [ip, setIp] = useState("127.0.0.1");
     const [application, setApplication] = useState("");
 
+
     const navigate = useNavigate();
+
+    const layerStyle = (x, y) => ({
+        position: "absolute",
+        display: "block",
+        left: "0px",
+        top: "0px",
+        transform: `translate3d(${x}px, ${y}px, 0px)`,
+        transformStyle: "preserve-3d",
+        backfaceVisibility: "hidden",
+    });
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -46,35 +57,35 @@ function DefaultErp() {
         };
 
 
-        
+
 
     }
 
 
     useEffect(() => {
-    const handleScroll = () => {
-      const elements = document.querySelectorAll(".wp3");
-      const windowHeight = window.innerHeight;
+        const handleScroll = () => {
+            const elements = document.querySelectorAll(".wp3");
+            const windowHeight = window.innerHeight;
 
-      elements.forEach((el) => {
-        const top = el.getBoundingClientRect().top;
+            elements.forEach((el) => {
+                const top = el.getBoundingClientRect().top;
 
-        // trigger animation when element is 75% visible
-        if (top < windowHeight * 0.75) {
-          el.classList.add("animated", "bounceInDown");
-        }
-      });
-    };
+                // trigger animation when element is 75% visible
+                if (top < windowHeight * 0.75) {
+                    el.classList.add("animated", "bounceInDown");
+                }
+            });
+        };
 
-    // listen to scroll
-    window.addEventListener("scroll", handleScroll);
+        // listen to scroll
+        window.addEventListener("scroll", handleScroll);
 
-    // run once on page load
-    handleScroll();
+        // run once on page load
+        handleScroll();
 
-    // cleanup
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+        // cleanup
+        return () => window.removeEventListener("scroll", handleScroll);
+    }, []);
     return (
         <>
             <link rel="stylesheet" href="/defaultErp.css" />
@@ -117,12 +128,40 @@ function DefaultErp() {
                             data-friction-y="0.1"
                             data-scalar-x="25"
                             data-scalar-y="15"
+                            style={{
+                                transform: "translate3d(0px, 0px, 0px)",
+                                transformStyle: "preserve-3d",
+                                backfaceVisibility: "hidden",
+                            }}
                         >
-                            {/* Empty Base Layer */}
-                            <li className="layer" data-depth="0.00"></li>
+                            <li
+                                className="layer"
+                                data-depth="0.00"
+                                style={{
+                                    position: "relative",
+                                    display: "block",
+                                    left: "0px",
+                                    top: "0px",
+                                    transform: "translate3d(0px, 0px, 0px)",
+                                    transformStyle: "preserve-3d",
+                                    backfaceVisibility: "hidden",
+                                }}
+                            />
 
-                            {/* Background */}
-                            <li className="layer" data-depth="0.10">
+                            {/* BG */}
+                            <li
+                                className="layer"
+                                data-depth="0.10"
+                                style={{
+                                    position: "absolute",
+                                    display: "block",
+                                    left: "0px",
+                                    top: "0px",
+                                    transform: "translate3d(26.7743px, -13.372px, 0px)",
+                                    transformStyle: "preserve-3d",
+                                    backfaceVisibility: "hidden",
+                                }}
+                            >
                                 <div
                                     className="background"
                                     data-0="transform: translate3d(0px, 0px, 0px);"
@@ -130,97 +169,72 @@ function DefaultErp() {
                                 />
                             </li>
 
-                            {/* Triangles */}
-                            <li className="layer" data-depth="0.15">
-                                <div className="triangles"></div>
+                            <li
+                                className="layer"
+                                data-depth="0.15"
+                                style={{
+                                    position: "absolute",
+                                    display: "block",
+                                    left: "0px",
+                                    top: "0px",
+                                    transform: "translate3d(40.1614px, -20.058px, 0px)",
+                                    transformStyle: "preserve-3d",
+                                    backfaceVisibility: "hidden",
+                                }}
+                            >
+                                <div className="triangles" />
                             </li>
 
                             {/* Small flakes */}
-                            <li className="layer" data-depth="0.20">
-                                <div className="depth-10">
+                            <li className="layer" data-depth="0.20" style={layerStyle(53.5486, -26.744)}>
+                                <div className="depth-10" data-0="opacity: 1;" data-top-bottom="opacity: 0;">
                                     <img src="GoldmedalWebsite/small-01.png" alt="flake" />
                                 </div>
                             </li>
 
-                            <li className="layer" data-depth="0.30">
-                                <div className="depth-11">
+                            <li className="layer" data-depth="0.30" style={layerStyle(80.3229, -40.1159)}>
+                                <div className="depth-11" data-0="opacity: 1;" data-top-bottom="opacity: 0;">
                                     <img src="GoldmedalWebsite/small-02.png" alt="flake" />
                                 </div>
                             </li>
 
-                            <li className="layer" data-depth="0.20">
-                                <div className="depth-12">
-                                    <img src="GoldmedalWebsite/small-03.png" alt="flake" />
-                                </div>
-                            </li>
-
-                            <li className="layer" data-depth="0.25">
-                                <div className="depth-13">
+                            <li className="layer" data-depth="0.25" style={layerStyle(66.9357, -33.4299)}>
+                                <div className="depth-13" data-0="opacity: 1;" data-top-bottom="opacity: 0;">
                                     <img src="GoldmedalWebsite/small-04.png" alt="flake" />
                                 </div>
                             </li>
 
                             {/* Flakes */}
-                            <li className="layer" data-depth="0.40">
-                                <div className="depth-1 flake1">
+                            <li className="layer" data-depth="0.40" style={layerStyle(107.097, -53.4879)}>
+                                <div className="depth-1 flake1" data-0="opacity: 1;" data-top-bottom="opacity: 0;">
                                     <img src="GoldmedalWebsite/flakes-1.png" alt="flake" />
                                 </div>
                             </li>
 
-                            <li className="layer" data-depth="0.50">
-                                <div className="depth-2 flake1">
+                            <li className="layer" data-depth="0.50" style={layerStyle(133.871, -66.8599)}>
+                                <div className="depth-2 flake1" data-0="opacity: 1;" data-top-bottom="opacity: 0;">
                                     <img src="GoldmedalWebsite/flakes-2.png" alt="flake" />
                                 </div>
                             </li>
 
-                            <li className="layer" data-depth="0.60">
-                                <div className="depth-3 flake1">
+                            <li className="layer" data-depth="0.60" style={layerStyle(160.646, -80.2319)}>
+                                <div className="depth-3 flake1" data-0="opacity: 1;" data-top-bottom="opacity: 0;">
                                     <img src="GoldmedalWebsite/flakes-3.png" alt="flake" />
                                 </div>
-                                <div className="depth-3 flake3">
+                                <div className="depth-3 flake3" data-0="opacity: 1;" data-top-bottom="opacity: 0;">
                                     <img src="GoldmedalWebsite/flakes33.png" alt="flake" />
                                 </div>
                             </li>
 
-                            <li className="layer" data-depth="0.90">
-                                <div className="depth-5">
-                                    <img src="GoldmedalWebsite/flakes.png" alt="flake" />
-                                </div>
-                            </li>
-
-                            {/* Hero Image */}
-                            <li className="layer" data-depth="0.10">
+                            {/* Hero */}
+                            <li className="layer" data-depth="0.1" style={layerStyle(26.7743, -13.372)}>
                                 <div
                                     className="hero-content fslick"
-                                    data-0="opacity:1;"
-                                    data-top-bottom="opacity:0;"
+                                    data-0="opacity: 1;"
+                                    data-top-bottom="opacity: 0;"
+                                    style={{ marginTop: "394.5px" }}
                                 >
                                     <img src="GoldmedalWebsite/amazing-01.png" alt="hero" />
-                                </div>
-                            </li>
-
-                            {/* Blur Layers */}
-                            <li className="layer" data-depth="0.30">
-                                <div className="depth-6">
-                                    <img src="GoldmedalWebsite/blurr.png" alt="blur" />
-                                </div>
-                            </li>
-
-                            <li className="layer" data-depth="0.30">
-                                <div className="depth-7">
-                                    <img src="GoldmedalWebsite/blurr-1.png" alt="blur" />
-                                </div>
-                            </li>
-
-                            <li className="layer" data-depth="0.30">
-                                <div className="depth-8">
-                                    <img src="GoldmedalWebsite/blurr-2.png" alt="blur" />
-                                </div>
-                            </li>
-
-                            <li className="layer" data-depth="0.30">
-                                <div className="depth-9">
-                                    <img src="GoldmedalWebsite/blurr-3.png" alt="blur" />
                                 </div>
                             </li>
                         </ul>
@@ -293,7 +307,7 @@ function DefaultErp() {
                                                     id="txtPassword"
                                                     className="input"
                                                     placeholder="Password"
-                                                    value={password} 
+                                                    value={password}
                                                     onChange={(e) => setPassword(e.target.value)}
                                                 />
 
